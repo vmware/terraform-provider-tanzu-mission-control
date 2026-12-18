@@ -4,7 +4,7 @@ go 1.27.4
 
 require (
 	github.com/asaskevich/govalidator v0.0.0-20230301143203-a9d515a09cc2
-	github.com/go-openapi/strfmt v0.27.5
+	github.com/go-openapi/strfmt v0.28.0
 	github.com/go-openapi/swag v0.30.0
 	github.com/go-test/deep v1.2.0
 	github.com/hashicorp/go-cty v1.5.0
