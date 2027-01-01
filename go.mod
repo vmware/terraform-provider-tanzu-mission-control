@@ -4,7 +4,7 @@ go 1.27.4
 
 require (
 	github.com/asaskevich/govalidator v0.0.0-20230301143203-a9d515a09cc2
-	github.com/go-openapi/strfmt v0.28.1
+	github.com/go-openapi/strfmt v0.29.0
 	github.com/go-openapi/swag v0.31.0
 	github.com/go-test/deep v1.2.0
 	github.com/hashicorp/go-cty v1.5.0
@@ -53,7 +53,7 @@ require (
 	github.com/go-openapi/swag/stringutils v0.31.0 // indirect
 	github.com/go-openapi/swag/typeutils v0.31.0 // indirect
 	github.com/go-openapi/swag/yamlutils v0.31.0 // indirect
-	github.com/go-viper/mapstructure/v2 v2.5.0 // indirect
+	github.com/go-viper/mapstructure/v2 v2.6.0 // indirect
 	github.com/golang/protobuf v1.5.4 // indirect
 	github.com/google/gnostic-models v0.7.1 // indirect
 	github.com/google/go-cmp v0.7.0 // indirect; indirec
